@@ -1,4 +1,5 @@
 {
   "provider": "admob",
-  "liveAds": false
+  "liveAds": false,
+  "afterEndlessLosses": 3
 }
