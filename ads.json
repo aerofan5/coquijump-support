@@ -1,9 +1,5 @@
 {
-  "provider": "house",
+  "provider": "admob",
   "liveAds": false,
-  "afterEndlessLosses": 1,
-  "promotion": {
-    "title": "Coquí Jump",
-    "message": "How high can you climb? Try to beat your Endless record."
-  }
+  "afterEndlessLosses": 1
 }
